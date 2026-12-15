@@ -1,0 +1,31 @@
+[
+  {
+    "entrada": "almoço 32,50 no débito",
+    "esperado": {"tipo": "despesa", "valor": "32.50",
+                 "categoria": "alimentacao", "data": null}
+  },
+
+  {
+    "entrada": "recebi 1500 do freela",
+    "esperado": {"tipo": "receita", "valor": "1500.00",
+                 "categoria": "..."}
+  },
+  
+  {
+    "entrada": "paguei 100,00 de aluguel",
+    "esperado": {"tipo": "despesa", "valor": "100.00",
+                 "categoria": "moradia", "data": null}
+  },
+
+  {
+    "entrada": "recebi 2000 do salário",
+    "esperado": {"tipo": "receita", "valor": "2000.00",
+                 "categoria": "..."}
+  },
+
+  {
+    "entrada": "Investi 500 do salário",
+    "esperado": {"tipo": "receita", "valor": "500.00",
+                 "categoria": "investimento"}
+  }
+]
